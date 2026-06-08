@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="190" height="56" viewBox="0 0 190 56" role="img" aria-label="build123d-parts-lib commit activity sparkline">
+  <rect width="190" height="56" fill="none"/>
+  <path d="M4 43 C16 43 25 42 34 39 S49 15 56 19 S69 29 76 17 S89 35 97 26 S109 42 116 37 S129 32 136 35 S150 43 157 28 S171 36 186 34" fill="none" stroke="#2ea043" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M4 43 C16 43 25 42 34 39 S49 15 56 19 S69 29 76 17 S89 35 97 26 S109 42 116 37 S129 32 136 35 S150 43 157 28 S171 36 186 34 L186 52 L4 52 Z" fill="#2ea043" opacity="0.16"/>
+</svg>
